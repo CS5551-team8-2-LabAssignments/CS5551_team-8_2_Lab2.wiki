@@ -1,3 +1,20 @@
+****Harish Chandra Jyoshi****
+
+****Class ID 09****
+
+****Team 8_2****
+
+****Developed a mashup application using the weather and knowledge api search. Developed code for Registration. Styled the login n registration n all pages.  Checked the quality of code using jslint.****
+
+****Sai Nagarjuna Kolla****
+
+****Class ID 12****
+
+****Team 8_2****
+
+****Developed a code for google login using auth2.0 and google apis. Rover site Home, about and Contact info details. Created wiki page. Checked the quality of code using jslint.****
+
+
 01 Register page
 
 ![](https://github.com/CS5551-team8-2-LabAssignments/CS5551_team-8_2_Lab2/blob/master/Documentation/01%20Register%20page.png)
