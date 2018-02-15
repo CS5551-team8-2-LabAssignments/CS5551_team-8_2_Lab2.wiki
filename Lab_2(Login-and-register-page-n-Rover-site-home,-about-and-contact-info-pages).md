@@ -16,11 +16,16 @@
 
 05 local storage
 
-![](https://github.com/CS5551-team8-2-LabAssignments/CS5551_team-8_2_Lab2/blob/master/Documentation/05%20local%20Storage.png)
+![](https://github.com/CS5551-team8-2-LabAssignments/CS5551_team-8_2_Lab2/blob/master/Documentation/05%20local%20storage%20(2).PNG)
 
-06 Rover site home page with weather forecast search
+06 Rover site home page with weather forecast search and knowledge search api usage
 
-![](https://github.com/CS5551-team8-2-LabAssignments/CS5551_team-8_2_Lab2/blob/master/Documentation/06%20Rover%20Website%20Home%20page%20with%20weather%20forecast.png)
+![](https://github.com/CS5551-team8-2-LabAssignments/CS5551_team-8_2_Lab2/blob/master/Documentation/06%20weather%20and%20knowledge%20search%20api%20output.PNG)
+
+
+home page
+
+![](https://github.com/CS5551-team8-2-LabAssignments/CS5551_team-8_2_Lab2/blob/master/Documentation/home%20page.PNG)
 
 07 weather forecast results
 
